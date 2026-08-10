@@ -1,3 +1,5 @@
+
+
 # ⚡ fused-turboquant
 
 [![PyPI](https://img.shields.io/pypi/v/fused-turboquant?color=blue)](https://pypi.org/project/fused-turboquant/)
@@ -305,7 +307,7 @@ Measured on Qwen3-8B via teacher-forced decode: 20 tokens prefilled, then ground
 | FusedTQ4, boundary V | **0.9825** | 0.8284 | First/last 2 layers at fp16 V |
 
 > Run full WikiText-2 perplexity evaluation:
-> `uv run python benchmarks/bench_e2e.py --model Qwen/Qwen3-8B --bits 4 --quality`
+> `uv run python benchmarks/bench_quality.py --model Qwen/Qwen3-8B --bits 4`
 
 ### Throughput
 
